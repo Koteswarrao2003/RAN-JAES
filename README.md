@@ -1,7 +1,6 @@
 # RAN-JAES: Cost-Aware Staged Selection of Encoding–Ansatz Configurations for Variational Quantum Classifiers
 
 ![Python](https://img.shields.io/badge/python-3.12%2B-blue)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Paper](https://img.shields.io/badge/paper-Quantum%20Machine%20Intelligence-blue)
 
 Official code and data repository for the paper:

@@ -136,28 +136,7 @@ The committed CSV/JSON files at the repository root are the exact outputs used i
 - Library circuits (ZZFeatureMap, RealAmplitudes, EfficientSU2) match Qiskit to within a global phase with identical CX counts.
 - Depolarizing and amplitude-damping channels reproduce analytic single-gate values; noiseless density matrices match statevectors.
 - Deterministic re-runs match all saved rows exactly.
-
-## Citation
-
-If you use RAN-JAES or the benchmark protocol in your research, please cite the paper:
-
-```bibtex
-@article{ranjaes2026,
-  title   = {Cost-Aware Staged Selection of Encoding--Ansatz Configurations for
-             Variational Quantum Classifiers: A Compute-Matched Benchmark under
-             Gate Budgets, Routing and Noise},
-  author  = {Koteswara Rao, Karampudi and Sandhya Saraswathi, Adari},
-  journal = {Quantum Machine Intelligence (Springer)},
-  note    = {Submitted},
-  year    = {2026}
-}
-```
-
-(The entry will be updated with the final volume/article number and DOI upon acceptance.)
-
-## License
-
-This repository is released under the MIT License — see [LICENSE](LICENSE).
+  
 
 ## Contact
 
